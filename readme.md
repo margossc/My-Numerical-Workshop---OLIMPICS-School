@@ -1,9 +1,3 @@
-<script type="text/javascript"
-  id="MathJax-script"
-  async
-  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
-</script>
-
 ## My first markdown file
 This is markdown file.
 
@@ -41,6 +35,9 @@ What I plan to do in the next 3 years:
 
 ## Let's write a mathematical formula
 A well known one: $E=mc^2$
+$$
+\int_0^\infty e^{-x^2} dx = \frac{\sqrt{\pi}}{2}
+$$
 
 ## A python  code:
 ```python
