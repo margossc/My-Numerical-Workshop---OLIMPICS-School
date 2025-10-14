@@ -12,6 +12,7 @@ And this is my picture!
 
 ![Cute girl](./Images/me.jpg)
 
+I like music.
 
 What I plan to do in the next 3 years:
 - Do more experiments
@@ -47,4 +48,6 @@ greet("world")
 ls -a
 ```
 
-<span style="color:tomato; font-weight:bold;">Important!</span>
+<span style="color:tomato; font-weight:bold;">Important!
+I like the gym.
+</span>
